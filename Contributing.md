@@ -1,0 +1,1 @@
+We are open to contributions of all types. We use a standard fork and pull request flow. Make sure all tests pass and you have sufficient documentation for your changes before submitting a PR.
