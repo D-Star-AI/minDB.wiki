@@ -1,4 +1,4 @@
-In order to query your spDB database efficiently, you’ll need to train the search index. You can do this by running the `db.train()` method. The index training process exploits patterns in your vectors to enable more efficient search. This means that you will need to retrain the index if the distribution of your data changes substantially.
+In order to query your minDB database efficiently, you’ll need to train the search index. You can do this by running the `db.train()` method. The index training process exploits patterns in your vectors to enable more efficient search. This means that you will need to retrain the index if the distribution of your data changes substantially.
 
 One rough proxy you can use to decide if you should retrain your index is the trained index coverage ratio (TICR). This measures the fraction of current database vectors that were present during the last `db.train()` call. If you’re confident that the distribution of your data is not changing, then you can ignore this number. But if you want to be conservative it’s probably a good idea to automatically retrain whenever this number falls below some threshold (0.2-0.5).
 
